@@ -1,0 +1,54 @@
+@charset "utf-8";
+body{
+	background-color: black;
+}
+h1 {
+	color: navajowhite;
+	text-decoration: underline wavy white 5px;
+	letter-spacing 10px;
+	text-shadow: 4px 5px 6px orange;
+}
+
+img:hove {
+		width:300px;
+		border: 15px dotted gold;
+		border-radius: 60%;
+}
+img:hover {
+		border: 2px dotted white;
+		width: 600px;
+		
+		}	
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: orange;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: orange;
+}
